@@ -1,0 +1,27 @@
+{
+  "name": "openshift-fullstack-demo",
+  "version": "1.0.0",
+  "description": "Fullstack Node.js and React demo for Red Hat OpenShift",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "node src/server.js",
+    "build": "cd frontend && npm install --include=dev && npm run build",
+    "start": "npm run build && node src/server.js"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "react",
+    "vite",
+    "openshift",
+    "cloud-computing"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
